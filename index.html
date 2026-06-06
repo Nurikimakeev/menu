@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turkistan Foods</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    color:#222;
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(0,0,0,0) 0%,
+        rgba(0,0,0,0) 6%,
+        rgba(245,235,215,1) 6%,
+        rgba(245,235,215,1) 94%,
+        rgba(0,0,0,0) 94%,
+        rgba(0,0,0,0) 100%
+    ),
+    url("https://i.pinimg.com/736x/00/d2/6f/00d26f998d647acfe1a3164f57ccc864.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1200px;
+    margin:0 auto;
+    padding:0 20px;
+}
+
+/* HEADER */
+header{
+    position: relative;
+    text-align:center;
+    padding:50px 0;
+    overflow:hidden;
+}
+
+/* Фон узбекского орнамента */
+header::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.45),
+            rgba(0,0,0,0.45)
+        ),
+        url("https://grizly.club/uploads/posts/2022-12/1671756381_grizly-club-p-uzbekskii-ornament-8.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    z-index:0;
+}
+
+/* Контент поверх фона */
+header .container{
+    position:relative;
+    z-index:1;
+}
+
+/* Логотип */
+.logo{
+    font-family:'Cinzel',serif;
+    font-size:56px;
+    color:#f4d27a;
+    text-shadow:
+        0 2px 4px rgba(0,0,0,.7),
+        0 0 15px rgba(0,0,0,.5);
+}
+
+/* Подзаголовок */
+.subtitle{
+    margin-top:10px;
+    font-size:20px;
+    color:#fff;
+    text-shadow:
+        0 2px 4px rgba(0,0,0,.7);
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:56px;
+color:#b8860b;
+}
+
+.subtitle{
+margin-top:10px;
+font-size:20px;
+color:#e4a80f;
+}
+
+/* LANGUAGE SWITCH */
+.lang-switch{
+position:absolute;
+top:20px;
+right:20px;
+}
+
+
+
+/* SECTIONS */
+section{
+padding:60px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+font-family:'Cinzel',serif;
+color:#b8860b;
+margin-bottom:40px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.55);
+    backdrop-filter:blur(5px);
+    border-radius:16px;
+    overflow:hidden;
+    transition:.3s;
+    padding:15px;
+}
+
+.food-img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.name{
+font-size:20px;
+color:#b8860b;
+font-weight:600;
+}
+
+.desc{
+margin-top:6px;
+color:#444;
+font-size:14px;
+}
+
+.price{
+margin-top:10px;
+font-size:18px;
+font-weight:700;
+color:#b8860b;
+}
+
+/* FOOTER */
+footer{
+padding:40px 0;
+text-align:center;
+margin-top:50px;
+}
+
+.contact{
+font-size:18px;
+line-height:1.8;
+color:#222;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+
+    <div class="logo">TURKISTAN FOODS</div>
+
+    <div class="subtitle" id="subtitle">Smak Uzbekistanu</div>
+
+    
+
+  </div>
+</header>
+
+<!-- SAŁATKI -->
+
+
+<!-- ZUPY -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Zupy</h2>
+    <div class="grid">
+
+      <div class="card"><img src="https://img.povar.ru/mobile/02/6e/37/2e/sup_s_govyadinoi_i_kartoshkoi-880353.jpg" alt="Sho’rpa wołowy" class="food-img"><div class="name">Sho’rpa wołowy</div><div class="price">23 PLN</div></div>
+      <div class="card"><img src="https://i.pinimg.com/564x/96/58/fa/9658fa2e856cf150a55fdf73e88cc343.jpg" alt="Sho’rpa baranina" class="food-img"><div class="name">Sho’rpa baranina</div><div class="price">25 PLN</div></div>
+      <div class="card"><img src="https://dunduk-culinar.ru/wp-content/uploads/2017/06/4351.jpg" alt="Lagman ujurski" class="food-img"><div class="name">Lagman ujurski</div><div class="price">22 PLN</div></div>
+      <div class="card"><img src="https://lafoy.ru/photo_l/foto-3469-0.jpg" alt="Chuchvara" class="food-img"><div class="name">Chuchvara</div><div class="price">23 PLN</div></div>
+      <div class="card"><img src="https://www.photorecept.ru/wp-content/uploads/2022/03/sup-mastava-1.jpg" alt="Mastava" class="food-img"><div class="name">Mastava</div><div class="price">22 PLN</div></div>
+      <div class="card"><img src="https://shuba.life/static/content/thumbs/1824x912/7/5e/cfa4om---c2x1x50px50p-up--00e92c73a88735f6fd3921ee2f9d45e7.jpg" alt="Samsy" class="food-img"><div class="name">Samsy</div><div class="price">8 PLN</div></div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- DANIA GŁÓWNE -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Dania Główne</h2>
+    <div class="grid">
+
+      <div class="card"><img src="https://greedy-panda.com/wp-content/uploads/2023/09/Ubbek-Plov-scaled.jpg" alt="Plov" class="food-img"><div class="name">Plov</div><div class="price">25 PLN</div></div>
+      <div class="card"><img src="https://vkusnoff.com/img/recepty/3883/big.webp" alt="Kazan Kebab" class="food-img"><div class="name">Kazan kabab</div><div class="price">37 PLN</div></div>
+      <div class="card"><img src="https://cravingtasty.com/wp-content/uploads/2017/11/chicken-tabaka-recipe-14.jpg" alt="Tabaka kurczak" class="food-img"><div class="name">Tabaka kurczak</div><div class="price">30 PLN</div></div>
+      <div class="card"><img src="https://st2.depositphotos.com/1744806/12218/i/450/depositphotos_122181314-stock-photo-noodles-with-laghman-sauce.jpg" alt="Smażona laghman" class="food-img"><div class="name">Smażona laghman</div><div class="price">30 PLN</div></div>
+      <div class="card"><img src="https://persiangood.com/wp-content/uploads/2020/08/1-min-4.jpg" alt="Dolma" class="food-img"><div class="name">Dolma</div><div class="price">30 PLN</div></div>
+      <div class="card"><img src="https://cdn.galleries.smcloud.net/t/galleries/gf-WzVZ-b57Y-b5xP_pierogi-manty-1280x960.jpg" alt="Manty" class="food-img"><div class="name">Manty</div><div class="price">25 PLN</div></div>
+      <div class="card"><img src="https://images.gastronom.ru/5Zl2Yozqhf64cBLCzSSQp8naQJQHRDYP3Pu9PWDEbHE/pr:recipe-cover-image/g:ce/rs:auto:0:0:0/L2Ntcy9hbGwtaW1hZ2VzLzFjMWM2MDg4LWUxYjctNGYzOS04ZGVmLWJhZmYyY2M1N2QxZS5qcGc.webp" alt="Chonim" class="food-img"><div class="name">Chonim</div><div class="price">25 PLN</div></div>
+      <div class="card"><img src="https://lifehacker.ru/wp-content/uploads/2020/01/Kak-prigotovit-idealnye-domashnie-chebureki_1579377232.jpg" alt="Cheburek" class="food-img"><div class="name">Cheburek</div><div class="price">10 PLN</div></div>
+      <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaJeN5KdHHbGuDloIGaPxGHuYsB6FRC6JxjVFr9M1V6T_NwsLb5VuR8X0&s=10" alt="Chleb" class="food-img"><div class="name">Chleb</div><div class="price">5 PLN</div></div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Sałatki</h2>
+    <div class="grid">
+
+      <div class="card"><img src="https://img.iamcook.ru/2023/upl/recipes/cat/u-ec03017e2380ff6b5c3927e1d35a1031.JPG" alt="Świeży sałatka" class="food-img"><div class="name">Świeży sałatka</div><div class="price">10 PLN</div></div>
+      <div class="card"><img src="https://www.kwestiasmaku.com/sites/v123.kwestiasmaku.com/files/caprese.jpg" alt="Sałatka Caprese" class="food-img"><div class="name">Sałatka Caprese</div><div class="price">20 PLN</div></div>
+      <div class="card"><img src="https://www.odzywiajsiezdrowo.pl/wp-content/uploads/2022/04/Salatka-z-awokado-i-burakami-miniatura.jpg" alt="Burakami" class="food-img"><div class="name">Burakami</div><div class="price">20 PLN</div></div>
+
+    </div>
+  </div>
+</section>
+<!-- KEBAB -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Kebab & Szawarma</h2>
+    <div class="grid">
+
+      <div class="card"><div class="name">Lavash z kurczakiem</div><div class="price">27 PLN</div></div>
+      <div class="card"><div class="name">Lavash z mięsem</div><div class="price">27 PLN</div></div>
+      <div class="card"><div class="name">Kebab box</div><div class="price">24–30 PLN</div></div>
+      <div class="card"><div class="name">Szawarma</div><div class="price">22–28 PLN</div></div>
+      <div class="card"><div class="name">Frytki</div><div class="price">12–15 PLN</div></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DESERY -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Desery</h2>
+    <div class="grid">
+
+      <div class="card"><div class="name">Napoleon</div><div class="price">20 PLN</div></div>
+      <div class="card"><div class="name">Medowik</div><div class="price">20 PLN</div></div>
+      <div class="card"><div class="name">Snickers</div><div class="price">20 PLN</div></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- NAPOJE -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Napoje</h2>
+    <div class="grid">
+
+      <div class="card"><div class="name">Herbata lemon</div><div class="price">8 PLN</div></div>
+      <div class="card"><div class="name">Kawa z mlekiem</div><div class="price">10 PLN</div></div>
+      <div class="card"><div class="name">Ayran</div><div class="price">8 PLN</div></div>
+      <div class="card"><div class="name">Kola / Fanta / Pepsi</div><div class="price">8 PLN</div></div>
+      <div class="card"><div class="name">Mohito</div><div class="price">5 PLN</div></div>
+      <div class="card"><div class="name">Lipton</div><div class="price">8 PLN</div></div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="contact">
+      📍 Świetlików 3B, Warszawa<br>
+      📞 +48 787 216 393<br>
+      🕐 11:00 – 23:00
+    </div>
+  </div>
+</footer>
+
+<script>
+function setLang(lang){
+  if(lang==="ru"){
+    document.getElementById("subtitle").innerHTML="Вкус Узбекистана";
+  } else {
+    document.getElementById("subtitle").innerHTML="Smak Uzbekistanu";
+  }
+}
+</script>
+
+</body>
+</html>
